@@ -10,7 +10,7 @@ and getting started
 
 ## LOGGING IN
 * Step1:
-To access BWise, click the link:[BernHard SbaCloud](: https://bernhard.sabacloud.com.)
+To access BWise, click the link:[BernHard SbaCloud](https://bernhard.sabacloud.com)
 * Step2:
 Enter your username and password. Your username is your Bernhard email address.The
 first time you log in,your password is welcome. Then click the SIGN IN button.
